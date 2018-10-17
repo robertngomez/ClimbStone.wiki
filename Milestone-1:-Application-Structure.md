@@ -1,1 +1,0 @@
-[Application Structure](files/Application_Structure.pdf "Application Structure PDF")
